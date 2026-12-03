@@ -14,6 +14,9 @@ const ui: Record<string, { loading: string; error: string; previous: string; nex
   kk: { loading: "Каталог жүктелуде…", error: "Каталогты жүктеу мүмкін болмады", previous: "Алдыңғы бет", next: "Келесі бет" },
   uz: { loading: "Katalog yuklanmoqda…", error: "Katalogni yuklab bo‘lmadi", previous: "Oldingi sahifa", next: "Keyingi sahifa" },
   ky: { loading: "Каталог жүктөлүүдө…", error: "Каталогду жүктөө мүмкүн болгон жок", previous: "Мурунку бет", next: "Кийинки бет" },
+  fr: { loading: "Chargement du catalogue…", error: "Impossible de charger le catalogue", previous: "Page précédente", next: "Page suivante" },
+  nl: { loading: "Catalogus laden…", error: "De catalogus kon niet worden geladen", previous: "Vorige pagina", next: "Volgende pagina" },
+  tg: { loading: "Каталог бор карда мешавад…", error: "Боркунии каталог имконнопазир аст", previous: "Саҳифаи пешина", next: "Саҳифаи баъдӣ" },
 };
 
 export default function PdfFlipbook({ src, title, locale = "ru" }: { src: string; title: string; locale?: string }) {

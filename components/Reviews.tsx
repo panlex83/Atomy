@@ -7,6 +7,7 @@ export default function Reviews({ t, locale }: any) {
     { code: "uz", label: "O‘zbekcha" },
     { code: "ky", label: "Кыргызча" },
   ];
+  const subtitleLocale = tracks.some((track) => track.code === locale) ? locale : "en";
 
   return (
     <section id="reviews" className="relative overflow-hidden bg-[#15110b] px-5 py-20 text-white md:px-8">
@@ -42,7 +43,7 @@ export default function Reviews({ t, locale }: any) {
                     kind="subtitles"
                     srcLang={track.code}
                     label={track.label}
-                    default={locale === track.code}
+                    default={subtitleLocale === track.code}
                   />
                 ))}
                 {t.reviews.iframeTitle}

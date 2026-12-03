@@ -1,4 +1,4 @@
-export const locales = ["ru", "en", "kk", "uz", "ky"] as const;
+export const locales = ["ru", "en", "kk", "uz", "ky", "fr", "nl", "tg"] as const;
 
 export type Locale = (typeof locales)[number];
 
@@ -10,6 +10,9 @@ export const localeNames: Record<Locale, string> = {
   kk: "Қазақша",
   uz: "O‘zbekcha",
   ky: "Кыргызча",
+  fr: "Français",
+  nl: "Nederlands",
+  tg: "Тоҷикӣ",
 };
 
 export function isLocale(value: string): value is Locale {

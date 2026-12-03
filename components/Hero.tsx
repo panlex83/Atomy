@@ -8,6 +8,9 @@ export default function Hero({ t }: any) {
     kk: `Мұқият әзірленген өсімдік кешеніне негізделген премиум кореялық өнім: ${ingredientNames[0]}, ${ingredientNames[1]} және ${ingredientNames[2]}.`,
     uz: `Puxta ishlab chiqilgan o‘simlik kompleksiga asoslangan premium koreys mahsuloti: ${ingredientNames[0]}, ${ingredientNames[1]} va ${ingredientNames[2]}.`,
     ky: `Кылдат иштелип чыккан өсүмдүк комплексине негизделген премиум кореялык өнүм: ${ingredientNames[0]}, ${ingredientNames[1]} жана ${ingredientNames[2]}.`,
+    fr: `Un produit coréen haut de gamme fondé sur un complexe végétal soigneusement élaboré : ${ingredientNames[0]}, ${ingredientNames[1]} et ${ingredientNames[2]}.`,
+    nl: `Een premium Koreaans product op basis van een zorgvuldig ontwikkeld plantencomplex met ${ingredientNames[0]}, ${ingredientNames[1]} en ${ingredientNames[2]}.`,
+    tg: `Маҳсулоти олӣ аз Корея, ки бар маҷмааи бодиққат таҳияшудаи гиёҳӣ асос ёфтааст: ${ingredientNames[0]}, ${ingredientNames[1]} ва ${ingredientNames[2]}.`,
   };
 
   const description = heroDescriptions[t.locale] || t.hero.description;

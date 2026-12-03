@@ -28,7 +28,11 @@ export function middleware(request: NextRequest) {
   } else if (hostname === "hemohim.uz" || hostname === "www.hemohim.uz") {
     locale = "uz";
   } else if (hostname === "hemohim.be" || hostname === "www.hemohim.be") {
-    locale = "en";
+    locale = request.headers.get("accept-language")?.toLowerCase().startsWith("nl")
+      ? "nl"
+      : "fr";
+  } else if (hostname === "hemohim.tj" || hostname === "www.hemohim.tj") {
+    locale = "tg";
   }
 
   const url = request.nextUrl.clone();

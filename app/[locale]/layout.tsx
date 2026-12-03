@@ -35,6 +35,9 @@ export async function generateMetadata({
         kk: siteConfig.domains.kk,
         uz: siteConfig.domains.uz,
         ky: siteConfig.domains.ky,
+        fr: siteConfig.domains.fr,
+        nl: siteConfig.domains.nl,
+        tg: siteConfig.domains.tg,
       },
     },
     openGraph: {

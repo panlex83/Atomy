@@ -45,5 +45,5 @@ export default async function Page({ params }: PageProps) {
 }
 
 export function generateStaticParams() {
-  return [{ locale: "ru" }, { locale: "en" }, { locale: "kk" }, { locale: "uz" }, { locale: "ky" }];
+  return [{ locale: "ru" }, { locale: "en" }, { locale: "kk" }, { locale: "uz" }, { locale: "ky" }, { locale: "fr" }, { locale: "nl" }, { locale: "tg" }];
 }
