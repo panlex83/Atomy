@@ -6,6 +6,7 @@ export default function VideoBlock({ t, locale }: any) {
     { code: "kk", label: "Қазақша" },
     { code: "uz", label: "O‘zbekcha" },
     { code: "ky", label: "Кыргызча" },
+    { code: "tg", label: "Тоҷикӣ" },
   ];
   const subtitleLocale = tracks.some((track) => track.code === locale) ? locale : "en";
 
